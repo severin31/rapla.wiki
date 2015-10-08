@@ -1,1 +1,1 @@
-[EventsResourcesFr](EventsResourcesFr)
+[Évènements/Ressources](EventsResourcesFr)
