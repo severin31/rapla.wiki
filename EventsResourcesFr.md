@@ -1,5 +1,3 @@
-EventsResourceFr
-
 Ressources et réservations sont à la base de tout logiciel de gestion de ressource. Avec l’aide de Rapla, vous pourrez facilement rassembler et gérer ces informations.
 
 ## ressources/personnes ##
