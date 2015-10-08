@@ -23,6 +23,7 @@
   * [Anwender-Dokumentation (deutsch)](UserDocumentationde)
     * [Handbuch](https://rapla.googlecode.com/svn/wiki/files/RaplaHandbuch.pdf)
     * [Video Tutorials](Tutorial)
+  * [Documentation Utilisateur (french)](UserDocumentationfr)
   * [Developers Guide](DevelopersGuide)
     * [CheckingOutRapla](CheckingOutRapla)
     * [BuildGuide](BuildGuide)
