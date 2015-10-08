@@ -24,6 +24,7 @@
     * [Handbuch](https://rapla.googlecode.com/svn/wiki/files/RaplaHandbuch.pdf)
     * [Video Tutorials](Tutorial)
   * [Documentation Utilisateur (french)](UserDocumentationfr)
+    * [Évènements/Ressources](EventsResourcesFr)
   * [Developers Guide](DevelopersGuide)
     * [CheckingOutRapla](CheckingOutRapla)
     * [BuildGuide](BuildGuide)
