@@ -5,7 +5,7 @@ Ressources et réservations sont à la base de tout logiciel de gestion de resso
 Les ressources peuvent être, entre autres choses, des salles, des ordinateurs, des projecteurs, des véhicules, etc.
 En créant différents types de ressource avec différents attributs et différentes catégorisations, vous pouvez personnaliser Rapla selon vos besoins.
 
-La gestion des planning pour les personnes dans Rapla est exactement la même que celle des ressources. C’est pourquoi ressources et personnes sont regroupées sur le même menu.
+La gestion des plannings pour les personnes dans Rapla est exactement la même que celle des ressources. C’est pourquoi ressources et personnes sont regroupées sur le même menu.
 
 ## évènement/réservations ##
 
