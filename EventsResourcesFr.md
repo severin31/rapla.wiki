@@ -13,6 +13,7 @@ Un évènement englobe une ou plusieurs réservation(s), sur laquelle ou lesquel
   * ''lundi de 8h à 10h (chaque semaine excepté le 12 octobre 2003) ''
   * ''jeudi de 10h à 12h (toutes les deux semaines) ''
   * ''vendredi 18 octobre de 13h à 15h (une fois) ''
+
 en un évènement (et une seule vue), au lieu de créer trois évènements séparés avec la même information.
 
 Chaque évènement peut être associé avec une ou plusieurs ressources. Par défaut chaque ressource est alors assignée à toutes les réservations, mais vous pouvez modifier cette assignation ainsi : le lundi salle A, et le mardi salle B.
